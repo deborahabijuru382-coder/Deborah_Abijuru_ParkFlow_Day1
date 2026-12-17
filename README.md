@@ -1,16 +1,15 @@
-# React + Vite
+# ParkFlow — Digital Parking Management Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some Oxlint rules.
+Frontend web application for **ParkFlow** built with **React.js**, **Vite**, **HTML5**, and **CSS3** using mock data and React state for the INTANGO TSS – DSE Frontend Development Practical Assessment.
 
-Currently, two official plugins are available:
+## Key Features
+- Role-aware authentication simulation (**Owner**, **Manager**, **Attendant**, **Cashier**) with validation and show/hide password.
+- Attendant dashboard with live statistics, **12** parking slots (`A-01` to `A-12`), `AVAILABLE` / `OCCUPIED` indicators, slot filters, and occupied-slot selection guard.
+- Vehicle entry registration with form validation, duplicate vehicle prevention, photo preview/removal, simulated ticket generation, and automatic active session updates.
+- Active parking sessions view with search, status indicators, and empty-state handling.
+- Reports view with date and lot filters, summary cards, search table, CSV export, and empty-state handling.
+- Responsive layout across desktop, tablet, and smartphone screens, with PWA metadata (`manifest.webmanifest`) and CI checks.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
-
-## React Compiler
-
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the Oxlint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and Oxlint's TypeScript related rules in your project.
+## Candidate
+- **Name:** Deborah Abijuru
+- **Repository:** `Deborah_Abijuru_ParkFlow_Day1`
